@@ -1,0 +1,167 @@
+2026-10-23 12:52:23.390219-03:00 database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:521)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:515)
+	at org.h2.mvstore.FileStore.writeInBackground(FileStore.java:1877)
+	at org.h2.mvstore.FileStore$BackgroundWriterThread.run(FileStore.java:2266)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 8 more
+Caused by: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:998)
+	... 3 more
+Caused by: java.lang.OutOfMemoryError: Java heap space
+2026-10-23 12:52:27.283833-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: Error General : "Error General : ""org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]""\000aGeneral error: ""org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"" [50000-250]"
+General error: "Error General : ""org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]""\000aGeneral error: ""org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"" [50000-250]" [50000-250]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.engine.Database.throwLastBackgroundException(Database.java:1841)
+	at org.h2.engine.SessionLocal.beforeCommitOrRollback(SessionLocal.java:783)
+	at org.h2.engine.SessionLocal.commit(SessionLocal.java:688)
+	at org.h2.command.Command.stop(Command.java:164)
+	at org.h2.command.Command.executeQuery(Command.java:238)
+	at org.h2.jdbc.JdbcPreparedStatement.executeQuery(JdbcPreparedStatement.java:130)
+	at scala.meta.internal.metals.JdbcEnrichments$XtensionConnection.query(JdbcEnrichments.scala:49)
+	at scala.meta.internal.metals.DependencySources.getBuildTarget(DependencySources.scala:27)
+	at scala.meta.internal.metals.BuildTargets.$anonfun$inverseSources$2(BuildTargets.scala:288)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.metals.BuildTargets.inverseSources(BuildTargets.scala:288)
+	at scala.meta.internal.metals.ReferenceProvider.$anonfun$didChange$1(ReferenceProvider.scala:67)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:521)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:515)
+	at org.h2.mvstore.FileStore.writeInBackground(FileStore.java:1877)
+	at org.h2.mvstore.FileStore$BackgroundWriterThread.run(FileStore.java:2266)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 8 more
+Caused by: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:998)
+	... 3 more
+	Suppressed: [CIRCULAR REFERENCE: org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]]
+Caused by: java.lang.OutOfMemoryError: Java heap space
+2026-10-23 12:52:27.290066-03:00 database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+	at org.h2.mvstore.MVStore.unlockAndCheckPanicCondition(MVStore.java:505)
+	at org.h2.mvstore.MVStore.commit(MVStore.java:923)
+	at org.h2.mvstore.MVStore.commit(MVStore.java:911)
+	at org.h2.mvstore.tx.TransactionStore.close(TransactionStore.java:444)
+	at org.h2.mvstore.db.Store.close(Store.java:354)
+	at org.h2.engine.Database.closeOpenFilesAndUnlock(Database.java:1312)
+	at org.h2.engine.Database.closeImpl(Database.java:1274)
+	at org.h2.engine.Database.close(Database.java:1193)
+	at org.h2.engine.Database.onShutdown(Database.java:1178)
+	at org.h2.engine.OnExitDatabaseCloser.onShutdown(OnExitDatabaseCloser.java:85)
+	at org.h2.engine.OnExitDatabaseCloser.run(OnExitDatabaseCloser.java:114)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 15 more
+Caused by: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:998)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:515)
+	at org.h2.mvstore.FileStore.writeInBackground(FileStore.java:1877)
+	at org.h2.mvstore.FileStore$BackgroundWriterThread.run(FileStore.java:2266)
+	Suppressed: org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.get(DbException.java:212)
+		at org.h2.message.DbException.convert(DbException.java:407)
+		at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+		at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+		at org.h2.mvstore.MVStore.panic(MVStore.java:521)
+		... 3 more
+	Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+		... 8 more
+	Caused by: [CIRCULAR REFERENCE: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]]
+Caused by: java.lang.OutOfMemoryError: Java heap space
+2026-10-23 12:52:27.291987-03:00 database: close
+org.h2.message.DbException: IO Exception: "Closing"
+IO Exception: "Closing" [90028-250]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.mvstore.db.Store.close(Store.java:358)
+	at org.h2.engine.Database.closeOpenFilesAndUnlock(Database.java:1312)
+	at org.h2.engine.Database.closeImpl(Database.java:1274)
+	at org.h2.engine.Database.close(Database.java:1193)
+	at org.h2.engine.Database.onShutdown(Database.java:1178)
+	at org.h2.engine.OnExitDatabaseCloser.onShutdown(OnExitDatabaseCloser.java:85)
+	at org.h2.engine.OnExitDatabaseCloser.run(OnExitDatabaseCloser.java:114)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: IO Exception: "Closing"
+IO Exception: "Closing" [90028-250]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 8 more
+Caused by: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:998)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:515)
+	at org.h2.mvstore.FileStore.writeInBackground(FileStore.java:1877)
+	at org.h2.mvstore.FileStore$BackgroundWriterThread.run(FileStore.java:2266)
+	Suppressed: org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.get(DbException.java:212)
+		at org.h2.message.DbException.convert(DbException.java:407)
+		at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+		at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+		at org.h2.mvstore.MVStore.panic(MVStore.java:521)
+		... 3 more
+	Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+		... 8 more
+	Caused by: [CIRCULAR REFERENCE: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]]
+	Suppressed: org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.get(DbException.java:212)
+		at org.h2.message.DbException.convert(DbException.java:407)
+		at org.h2.mvstore.db.Store.lambda$new$0(Store.java:123)
+		at org.h2.mvstore.MVStore.handleException(MVStore.java:1693)
+		at org.h2.mvstore.MVStore.unlockAndCheckPanicCondition(MVStore.java:505)
+		at org.h2.mvstore.MVStore.commit(MVStore.java:923)
+		at org.h2.mvstore.MVStore.commit(MVStore.java:911)
+		at org.h2.mvstore.tx.TransactionStore.close(TransactionStore.java:444)
+		at org.h2.mvstore.db.Store.close(Store.java:354)
+		at org.h2.engine.Database.closeOpenFilesAndUnlock(Database.java:1312)
+		at org.h2.engine.Database.closeImpl(Database.java:1274)
+		at org.h2.engine.Database.close(Database.java:1193)
+		at org.h2.engine.Database.onShutdown(Database.java:1178)
+		at org.h2.engine.OnExitDatabaseCloser.onShutdown(OnExitDatabaseCloser.java:85)
+		at org.h2.engine.OnExitDatabaseCloser.run(OnExitDatabaseCloser.java:114)
+	Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]"
+General error: "org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]" [50000-250]
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+		at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+		... 15 more
+	Caused by: [CIRCULAR REFERENCE: org.h2.mvstore.MVStoreException: java.lang.OutOfMemoryError: Java heap space [2.5.250/3]]
+Caused by: java.lang.OutOfMemoryError: Java heap space

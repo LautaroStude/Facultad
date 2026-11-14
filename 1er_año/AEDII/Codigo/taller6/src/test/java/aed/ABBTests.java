@@ -82,6 +82,23 @@ class ABBTests {
     }
 
     @Test
+    void eliminar_elemento_inexistente_no_cambia_el_conjunto() {
+        ABB<Integer> conjunto = new ABB<Integer>();
+
+        conjunto.insertar(10);
+        conjunto.insertar(5);
+        conjunto.insertar(15);
+
+        conjunto.eliminar(42);
+
+        assertEquals(3, conjunto.cardinal());
+        assertTrue(conjunto.pertenece(10));
+        assertTrue(conjunto.pertenece(5));
+        assertTrue(conjunto.pertenece(15));
+        assertFalse(conjunto.pertenece(42));
+    }
+
+    @Test
     void insertar_cinco_nombres() {
         ABB<String> conjunto = new ABB<String>();
 

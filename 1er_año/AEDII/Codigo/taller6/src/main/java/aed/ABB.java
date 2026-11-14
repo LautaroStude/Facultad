@@ -110,9 +110,56 @@ public class ABB<T extends Comparable<T>> {
         return encontrado;
     }
 
-    public void eliminar(T elem){
-        throw new UnsupportedOperationException("No implementada aun");
-    }
+    public void eliminar(T elem) {
+            Nodo actual = raiz;
+            boolean eliminado = false;
+            
+            //busco mi nodo
+            while (actual != null && !eliminado) {
+                int comparacion = elem.compareTo(actual.valor);
+                
+                if (comparacion == 0) {
+                    //caso que mi nodo tenga dos hijos
+                    if (actual.izq != null && actual.der != null) {
+                        //busco el sucesor para reemplazar
+                        Nodo sucesor = actual.der;
+                        while (sucesor.izq != null) {
+                            sucesor = sucesor.izq;
+                        }
+                        actual.valor = sucesor.valor;
+                        actual = sucesor;
+                    }
+                    
+                    //a lo sumo un hijo
+                    Nodo hijo = null;
+                    if (actual.izq != null) {
+                        hijo = actual.izq;
+                    } else {
+                        hijo = actual.der;
+                    }
+                    
+                    //era la raiz
+                    if (actual.padre == null) {
+                        raiz = hijo;
+                    } else if (actual == actual.padre.izq) {
+                        actual.padre.izq = hijo;
+                    } else {
+                        actual.padre.der = hijo;
+                    }
+                    if (hijo != null) {
+                        hijo.padre = actual.padre;
+                    }
+                    
+                    cardinal--;
+                    eliminado = true;
+                    
+                } else if (comparacion < 0) {
+                    actual = actual.izq;
+                } else {
+                    actual = actual.der;
+                }
+            }
+        }
 
     public String toString(){
         String resultado = "{";
