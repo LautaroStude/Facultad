@@ -1,0 +1,8 @@
+Subconjunto,Píxeles,Mejor k,Mejor Accuracy,Rango
+vertice_izquierdo_triangulo_casa,4,6,0.909,0.9 - 0.909
+pixeles_maximos_minimos,6,11,0.864,0.854 - 0.864
+pixel_lado_arriba_cuadrado,5,10,0.852,0.508 - 0.852
+pixeles_maximos,3,13,0.847,0.497 - 0.847
+pixeles_minimos,3,5,0.838,0.83 - 0.838
+pixeles_techo,3,9,0.81,0.789 - 0.81
+pixeles_vertices_triangulo,3,9,0.805,0.797 - 0.805
